@@ -1,0 +1,27 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="WindowBackground" Color="#FAF4F5"/>
+    <SolidColorBrush x:Key="CardBackground" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ListBackground" Color="#F8E8EE"/>
+    <SolidColorBrush x:Key="ListItemBackground" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ListItemHover" Color="#F3DDE5"/>
+    <SolidColorBrush x:Key="ListItemSelected" Color="#E8B4C9"/>
+
+    <SolidColorBrush x:Key="MenuBackground" Color="#F8E8EE"/>
+    <SolidColorBrush x:Key="MenuItemHover" Color="#E8B4C9"/>
+    <SolidColorBrush x:Key="MenuText" Color="#5A4A4F"/>
+    <SolidColorBrush x:Key="MenuBorder" Color="#F0E6E9"/>
+
+    <SolidColorBrush x:Key="TextColor" Color="#5A4A4F"/>
+    <SolidColorBrush x:Key="TextSecondary" Color="#8C7B7F"/>
+
+    <SolidColorBrush x:Key="ButtonBackground" Color="#E8B4C9"/>
+    <SolidColorBrush x:Key="ButtonHover" Color="#D49AB3"/>
+    <SolidColorBrush x:Key="ButtonPressed" Color="#C1859F"/>
+    <SolidColorBrush x:Key="ButtonForeground" Color="#5A4A4F"/>
+    <SolidColorBrush x:Key="ButtonBorder" Color="#F0E6E9"/>
+
+   
+    <SolidColorBrush x:Key="BorderColor" Color="#F0E6E9"/>
+    <SolidColorBrush x:Key="ShadowColor" Color="#26DAB2BF"/>
+</ResourceDictionary>

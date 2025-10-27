@@ -1,0 +1,60 @@
+﻿<Page x:Class="WpfApp888.Pages.Priem"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp888.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Background="{DynamicResource WindowBackground}"
+      Title="Priem">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Label Content="История приемов" FontSize="10" HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="0"/>
+
+        <ListView Grid.Row="1" Grid.Column="0" ItemsSource="{Binding SelectedPacient.AppointmentStories}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Дата приема: "/>
+                            <TextBlock Text="{Binding Date}"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Диагноз: "/>
+                            <TextBlock Text="{Binding Diagnosis}"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Рекомендации: "/>
+                            <TextBlock Text="{Binding Recomendations}"/>
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1">
+            <TextBlock Text="Идентификатор пациента:" />
+            <TextBox Text="{Binding SelectedPacient.Id}"/>
+            <TextBlock Text="Дата визита:" />
+            <TextBox x:Name="AppointmentDate" />
+            <TextBlock Text="Диагноз:"  />
+            <TextBox x:Name="AppointmentDiagnosis" Height="50" />
+            <TextBlock Text="Рекомендации:" />
+            <TextBox x:Name="AppointmentRecomendations" Height="40" />
+            <Button Style="{StaticResource AddButton}" Click="AddPriem_Click"/>
+            <Button Content="Назад" Click="Back_Click" />
+        </StackPanel>
+
+        <Label Content="Прием пациента:" HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="1"/>
+    </Grid>
+</Page>
