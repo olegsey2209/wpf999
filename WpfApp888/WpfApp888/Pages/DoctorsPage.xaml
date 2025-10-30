@@ -19,7 +19,7 @@
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal">
+        <StackPanel Style="{StaticResource Horizontal}">
             <Button Click="CreatePatient_Click">Создать пациента</Button>
             <Button Click="StartAppointment_Click">Начать прием</Button>
             <Button Click="EditPatient_Click">Изменить информацию</Button>
@@ -29,11 +29,11 @@
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="ID: "/>
                             <TextBlock Text="{Binding Id}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="ФИО: "/>
                             <TextBlock Text="{Binding LastName}"/>
                             <TextBlock Text=" "/>
@@ -41,11 +41,11 @@
                             <TextBlock Text=" "/>
                             <TextBlock Text="{Binding MiddleName}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Дата рождения: "/>
                             <TextBlock Text="{Binding Birthday}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Телефон: "/>
                             <TextBlock Text="{Binding PhoneNumber}"/>
                         </StackPanel>
@@ -54,11 +54,11 @@
             </ListView.ItemTemplate>
         </ListView>
 
-        <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1" >
+        <StackPanel Style="{StaticResource Vertical}" Grid.Row="1" Grid.Column="1" >
             <TextBlock Text="Идентификатор доктора:" />
             <TextBlock Text="{Binding CurrentDoctor.Id}" />
             <TextBlock Text="ФИО:" />
-            <StackPanel Orientation="Horizontal">
+            <StackPanel Style="{StaticResource Horizontal}">
                 <TextBlock Text="{Binding CurrentDoctor.LastName}"/>
                 <TextBlock Text=" "/>
                 <TextBlock Text="{Binding CurrentDoctor.Name}"  />
@@ -72,6 +72,6 @@
             <TextBlock Text="{Binding CurrentDoctor.Specialisation}" />
         </StackPanel>
 
-        <Label Content="Информация о пользователе"  HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="1"/>
+        <Label Content="Информация о пользователе"  Style="{StaticResource Lab}" Grid.Row="0" Grid.Column="1"/>
     </Grid>
 </Page>

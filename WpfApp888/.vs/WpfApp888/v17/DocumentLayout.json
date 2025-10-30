@@ -3,48 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\colors\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\colors\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\textbox.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\textblock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\ui\\textblock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\textblock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\menu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\stackpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\stackpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\ui\\menu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\menu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\listview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\ui\\listview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\listview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\ui\\label.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\label.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\ui\\button.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\styles\\colors\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\colors\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\pages\\createpac.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\pages\\createpac.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\styles\\colors\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\pages\\vhod.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -67,15 +59,31 @@
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\pages\\doctorspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\pages\\createpac.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\pages\\createpac.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\wpfapp888.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\wpfapp888.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|c:\\users\\st310-05\\desktop\\wpf888-main\\wpfapp888\\wpfapp888\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\wpfapp888\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{03EE321F-01C4-4710-8B64-D9DB57AB6B5A}|WpfApp888\\WpfApp888.csproj|solutionrelative:wpfapp888\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -134,11 +142,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
+              "Title": "StackPanel.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\StackPanel.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\StackPanel.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\StackPanel.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\UI\\StackPanel.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T05:34:17.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoctorsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\DoctorsPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Pages\\DoctorsPage.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\DoctorsPage.xaml",
+              "RelativeToolTip": "WpfApp888\\Pages\\DoctorsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:56:04.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IzmPac.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\IzmPac.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Pages\\IzmPac.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\IzmPac.xaml",
+              "RelativeToolTip": "WpfApp888\\Pages\\IzmPac.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:54:02.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Registr.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Registr.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Pages\\Registr.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Registr.xaml",
+              "RelativeToolTip": "WpfApp888\\Pages\\Registr.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:57:05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Vhod.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Vhod.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Pages\\Vhod.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Vhod.xaml",
+              "RelativeToolTip": "WpfApp888\\Pages\\Vhod.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:57:03.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "ListView.xaml",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\ListView.xaml",
               "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\ListView.xaml",
@@ -146,6 +214,102 @@
               "RelativeToolTip": "WpfApp888\\Styles\\UI\\ListView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-10-27T04:13:09.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Menu.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\Menu.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\Menu.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\Menu.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\UI\\Menu.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:13:38.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:01:54.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Priem.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Priem.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Pages\\Priem.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Priem.xaml",
+              "RelativeToolTip": "WpfApp888\\Pages\\Priem.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:53:00.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DefaultColors.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:02:47.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TextBlock.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBlock.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\TextBlock.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBlock.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\UI\\TextBlock.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:14:09.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TextBox.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBox.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\TextBox.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBox.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\UI\\TextBox.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T04:14:31.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreatePac.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\CreatePac.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Pages\\CreatePac.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\CreatePac.xaml",
+              "RelativeToolTip": "WpfApp888\\Pages\\CreatePac.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:51:00.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp888\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:47:51.04Z",
               "EditorCaption": ""
             },
             {
@@ -162,172 +326,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Menu.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\Menu.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\Menu.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\Menu.xaml",
-              "RelativeToolTip": "WpfApp888\\Styles\\UI\\Menu.xaml",
+              "DocumentIndex": 5,
+              "Title": "Label.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\Label.xaml",
+              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\Label.xaml",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\Label.xaml",
+              "RelativeToolTip": "WpfApp888\\Styles\\UI\\Label.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-27T04:13:38.722Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TextBlock.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBlock.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\TextBlock.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBlock.xaml",
-              "RelativeToolTip": "WpfApp888\\Styles\\UI\\TextBlock.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-27T04:14:09.562Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TextBox.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBox.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Styles\\UI\\TextBox.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\UI\\TextBox.xaml",
-              "RelativeToolTip": "WpfApp888\\Styles\\UI\\TextBox.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-27T04:14:31.802Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DefaultColors.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
-              "RelativeToolTip": "WpfApp888\\Styles\\Colors\\DefaultColors.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-27T04:02:47.018Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DarkTheme.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
-              "RelativeToolTip": "WpfApp888\\Styles\\Colors\\DarkTheme.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-27T04:01:54.851Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml",
-              "RelativeToolTip": "WpfApp888\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:47:51.04Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\App.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp888\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\App.xaml.cs",
-              "RelativeToolTip": "WpfApp888\\App.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAJAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-23T06:24:28.46Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp888\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml.cs",
-              "RelativeToolTip": "WpfApp888\\MainWindow.xaml.cs",
-              "ViewState": "AQIAAFoAAAAAAAAAAAAqwHgAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-23T03:58:33.472Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CreatePac.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\CreatePac.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Pages\\CreatePac.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\CreatePac.xaml",
-              "RelativeToolTip": "WpfApp888\\Pages\\CreatePac.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:51:00.87Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "DoctorsPage.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\DoctorsPage.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Pages\\DoctorsPage.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\DoctorsPage.xaml",
-              "RelativeToolTip": "WpfApp888\\Pages\\DoctorsPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:56:04.708Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "IzmPac.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\IzmPac.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Pages\\IzmPac.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\IzmPac.xaml",
-              "RelativeToolTip": "WpfApp888\\Pages\\IzmPac.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:54:02.383Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Priem.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Priem.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Pages\\Priem.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Priem.xaml",
-              "RelativeToolTip": "WpfApp888\\Pages\\Priem.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:53:00.296Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Registr.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Registr.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Pages\\Registr.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Registr.xaml",
-              "RelativeToolTip": "WpfApp888\\Pages\\Registr.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:57:05Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Vhod.xaml",
-              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Vhod.xaml",
-              "RelativeDocumentMoniker": "WpfApp888\\Pages\\Vhod.xaml",
-              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Vhod.xaml",
-              "RelativeToolTip": "WpfApp888\\Pages\\Vhod.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-23T03:57:03.593Z",
+              "WhenOpened": "2025-10-30T05:25:29.495Z",
               "EditorCaption": ""
             },
             {
@@ -344,7 +350,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp888\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp888\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAqwHgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:58:33.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp888\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp888\\App.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T06:24:28.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "IzmPac.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\IzmPac.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pages\\IzmPac.xaml.cs",
@@ -356,7 +386,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "P_7232592.json",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\bin\\Debug\\net8.0-windows\\Patients\\P_7232592.json",
               "RelativeDocumentMoniker": "WpfApp888\\bin\\Debug\\net8.0-windows\\Patients\\P_7232592.json",
@@ -368,7 +398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\AssemblyInfo.cs",
               "RelativeDocumentMoniker": "WpfApp888\\AssemblyInfo.cs",
@@ -380,19 +410,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "WpfApp888",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\WpfApp888.csproj",
               "RelativeDocumentMoniker": "WpfApp888\\WpfApp888.csproj",
               "ToolTip": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\WpfApp888.csproj",
               "RelativeToolTip": "WpfApp888\\WpfApp888.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-27T04:05:03.104Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T04:05:03.104Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "Pacient.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pacient.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pacient.cs",
@@ -404,7 +433,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "Doctor.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Doctor.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Doctor.cs",
@@ -416,7 +445,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "WpfApp888",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\WpfApp888.csproj",
               "RelativeDocumentMoniker": "WpfApp888\\WpfApp888.csproj",
@@ -428,7 +457,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "CreatePac.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\CreatePac.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pages\\CreatePac.xaml.cs",
@@ -440,7 +469,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "ThemeHelper.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\ThemeHelper.cs",
               "RelativeDocumentMoniker": "WpfApp888\\ThemeHelper.cs",
@@ -448,12 +477,11 @@
               "RelativeToolTip": "WpfApp888\\ThemeHelper.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAADoAAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T04:10:51.774Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-27T04:10:51.774Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "DoctorsPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\DoctorsPage.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pages\\DoctorsPage.xaml.cs",
@@ -465,7 +493,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 32,
               "Title": "AppointmentStory.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\AppointmentStory.cs",
               "RelativeDocumentMoniker": "WpfApp888\\AppointmentStory.cs",
@@ -477,7 +505,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "Registr.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Registr.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pages\\Registr.xaml.cs",
@@ -489,7 +517,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "Vhod.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Vhod.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pages\\Vhod.xaml.cs",
@@ -501,7 +529,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "Priem.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-05\\Desktop\\wpf888-main\\WpfApp888\\WpfApp888\\Pages\\Priem.xaml.cs",
               "RelativeDocumentMoniker": "WpfApp888\\Pages\\Priem.xaml.cs",

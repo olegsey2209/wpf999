@@ -10,7 +10,7 @@
       Title="Registr">
 
     <Grid>
-        <StackPanel Width="165" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Style="{StaticResource CenteredForm}">
             <TextBlock Text="Фамилия:" />
             <TextBox x:Name="LastNameBox" />
             <TextBlock Text="Имя:" />

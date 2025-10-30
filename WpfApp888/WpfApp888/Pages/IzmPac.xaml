@@ -20,21 +20,21 @@
             <RowDefinition Height="auto"/>
         </Grid.RowDefinitions>
 
-        <Label Content="История приемов" HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="0"/>
+        <Label Content="История приемов" Style="{StaticResource Lab}" Grid.Row="0" Grid.Column="0"/>
 
         <ListView Grid.Row="1" Grid.Column="0" ItemsSource="{Binding SelectedPacient.AppointmentStories}">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <StackPanel >
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Дата приема: "/>
                             <TextBlock Text="{Binding Date}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Диагноз: "/>
                             <TextBlock Text="{Binding Diagnosis}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Рекомендации: "/>
                             <TextBlock Text="{Binding Recomendations}"/>
                         </StackPanel>
@@ -43,12 +43,12 @@
             </ListView.ItemTemplate>
         </ListView>
 
-        <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.Column="0" >
+        <StackPanel Style="{StaticResource Horizontal}" Grid.Row="2" Grid.Column="0" >
             <TextBox x:Name="SearchPatientId" Width="100"   TextChanged="SearchPatientId_TextChanged"/>
             <Button Content="Найти пациента" Click="SearchPatient_Click" />
         </StackPanel>
 
-        <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1" >
+        <StackPanel Style="{StaticResource Vertical}" Grid.Row="1" Grid.Column="1" >
             <TextBlock Text="Идентификатор пациента:" />
             <TextBlock Text="{Binding SelectedPacient.Id}" />
 
@@ -72,6 +72,6 @@
             <Button Content="Назад" Click="Back_Click"/>
         </StackPanel>
 
-        <Label Content="Изменение пациента:"  HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="1"/>
+        <Label Content="Изменение пациента:" Style="{StaticResource Lab}" Grid.Row="0" Grid.Column="1"/>
     </Grid>
 </Page>

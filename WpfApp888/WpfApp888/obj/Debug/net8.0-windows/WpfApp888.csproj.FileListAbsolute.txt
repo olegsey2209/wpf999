@@ -91,3 +91,6 @@ C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windo
 C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windows\Styles\UI\TextBlock.baml
 C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
 C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windows\Styles\UI\StackPanel.baml
+C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windows\WpfApp888.sourcelink.json
+C:\Users\st310-05\Desktop\wpf888-main\WpfApp888\WpfApp888\obj\Debug\net8.0-windows\Styles\UI\Label.baml

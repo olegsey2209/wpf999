@@ -12,6 +12,8 @@
                 <ResourceDictionary Source="/Styles/UI/Menu.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/TextBlock.xaml"/>
                 <ResourceDictionary Source="/Styles/UI/TextBox.xaml"/>
+                <ResourceDictionary Source="/Styles/UI/StackPanel.xaml"/>
+                <ResourceDictionary Source="/Styles/UI/Label.xaml"/>
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
  

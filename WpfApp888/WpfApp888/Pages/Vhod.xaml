@@ -10,7 +10,7 @@
       Title="Vhod">
 
     <Grid>
-        <StackPanel Width="165" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Style="{StaticResource CenteredForm}">
             <TextBlock Text="Идентификатор:" />
             <TextBox x:Name="DoctorIdInput" Text="" />
             <TextBlock Text="Пароль:" />

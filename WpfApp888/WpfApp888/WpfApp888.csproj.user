@@ -57,10 +57,16 @@
     <Page Update="Styles\UI\Button.xaml">
       <SubType>Designer</SubType>
     </Page>
+    <Page Update="Styles\UI\Label.xaml">
+      <SubType>Designer</SubType>
+    </Page>
     <Page Update="Styles\UI\ListView.xaml">
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Styles\UI\Menu.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Styles\UI\StackPanel.xaml">
       <SubType>Designer</SubType>
     </Page>
     <Page Update="Styles\UI\TextBlock.xaml">

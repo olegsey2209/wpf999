@@ -19,21 +19,21 @@
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <Label Content="История приемов" FontSize="10" HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="0"/>
+        <Label Content="История приемов" Style="{StaticResource Lab}" Grid.Row="0" Grid.Column="0"/>
 
         <ListView Grid.Row="1" Grid.Column="0" ItemsSource="{Binding SelectedPacient.AppointmentStories}">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Дата приема: "/>
                             <TextBlock Text="{Binding Date}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Диагноз: "/>
                             <TextBlock Text="{Binding Diagnosis}"/>
                         </StackPanel>
-                        <StackPanel Orientation="Horizontal">
+                        <StackPanel Style="{StaticResource Horizontal}">
                             <TextBlock Text="Рекомендации: "/>
                             <TextBlock Text="{Binding Recomendations}"/>
                         </StackPanel>
@@ -42,19 +42,19 @@
             </ListView.ItemTemplate>
         </ListView>
 
-        <StackPanel Orientation="Vertical" Grid.Row="1" Grid.Column="1">
+        <StackPanel Style="{StaticResource Vertical}" Grid.Row="1" Grid.Column="1">
             <TextBlock Text="Идентификатор пациента:" />
             <TextBox Text="{Binding SelectedPacient.Id}"/>
             <TextBlock Text="Дата визита:" />
             <TextBox x:Name="AppointmentDate" />
             <TextBlock Text="Диагноз:"  />
-            <TextBox x:Name="AppointmentDiagnosis" Height="50" />
+            <TextBox x:Name="AppointmentDiagnosis" />
             <TextBlock Text="Рекомендации:" />
-            <TextBox x:Name="AppointmentRecomendations" Height="40" />
+            <TextBox x:Name="AppointmentRecomendations" />
             <Button Style="{StaticResource AddButton}" Click="AddPriem_Click"/>
             <Button Content="Назад" Click="Back_Click" />
         </StackPanel>
 
-        <Label Content="Прием пациента:" HorizontalAlignment="Center" FontWeight="Bold" Grid.Row="0" Grid.Column="1"/>
+        <Label Content="Прием пациента:" Style="{StaticResource Lab}" Grid.Row="0" Grid.Column="1"/>
     </Grid>
 </Page>
